@@ -1,10 +1,10 @@
-# ESP32-WROOM-32 Development Board
+# Vulpini MiniZeroS3 Development Board
 
 A breadboard-friendly ESP32 development board designed for reliable prototyping, IoT projects, and embedded applications.
 
 ## ✨ Features
 
-- **ESP32-WROOM-32** – Powerful Wi-Fi and Bluetooth microcontroller.
+- **ESP32-S3-Mini-1** – Powerful Wi-Fi and Bluetooth microcontroller.
 - **Breadboard Friendly** – Standard pin spacing for easy prototyping.
 - **CH340 USB-to-Serial** – Easy programming and debugging over USB.
 - **RGB LED** – Onboard RGB LED for status indication and visual feedback.
@@ -32,7 +32,7 @@ This repository includes all the files needed to work with the board, neatly org
 
 | Component | Description |
 |---|---|
-| MCU | ESP32-WROOM-32 |
+| MCU | ESP32-S3-Mini-1 |
 | USB-to-Serial | CH340 |
 | Connectivity | Wi-Fi & Bluetooth |
 | RGB LED | Onboard |
