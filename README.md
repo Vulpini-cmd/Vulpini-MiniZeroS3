@@ -1,4 +1,4 @@
-![Board Pinout](MiniZeroS3.png)
+![Board Pinout](Group 324.png)
 
 # Vulpini MiniZeroS3 Development Board
 
