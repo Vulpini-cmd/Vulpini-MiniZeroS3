@@ -41,9 +41,12 @@ This repository includes all the files needed to work with the board, neatly org
 ## 📄 License
 
 See the license file in this repository for usage and distribution terms.
-
 ## ⭐ Support
 
 If you like this project, consider giving the repository a star!
 
 Happy hacking! 🔥
+-
+# Catch you in the next one!
+Also, I'm so glad that anyone is reading what I just wrote! I can't test it or print it yet, and if I do, I will give you an update here: nothing...yet
+
